@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-01T13:37:11.643637+00:00",
+  "generated_at": "2026-12-01T14:33:11.756748+00:00",
   "licenses": [
     {
       "installation_id": "0592033fa77cb7479a507bbb9d4c02b01b715b586fe56a5be9c5c4cd3a3cd81d",
@@ -65,7 +65,14 @@
       "status": "active",
       "expires_at": null,
       "updated_at": "2026-11-27T11:05:40.004719+00:00"
+    },
+    {
+      "installation_id": "ff4c0445bc6d476ac6bba66e989f02404c6643b0e9ec63fb2751d55a05605a8b",
+      "label": "Eunice Almeida",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "KUBN90kClO7z3lQbduUj4+oN6wKPVrmurO822Yh/pcauGp63Vi9ifkSHpEQroLCfQma7KMOoRBhxvB725UPpBQ=="
+  "signature": "WmFgtriQY5FaRKu0x5DGFa93diOA/pqd2vly+t4JoLUlrOUg11RmaqrN8SxmzgGKNVNbI3DnjLAIP0IIgoP1Bw=="
 }
