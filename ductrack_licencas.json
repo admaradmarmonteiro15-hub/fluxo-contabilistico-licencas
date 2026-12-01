@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-01T16:39:42.656599+00:00",
+  "generated_at": "2026-12-01T17:15:38.178786+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -37,6 +37,13 @@
       "status": "active",
       "expires_at": null,
       "updated_at": "2026-11-27T11:04:25.072442+00:00"
+    },
+    {
+      "installation_id": "5438915b57df8f6f648d39c50f049a33b291daf44eeacc8cbd73f95cb469e637",
+      "label": "Yesmine Rodrigues",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-01T17:15:38.124127+00:00"
     },
     {
       "installation_id": "5aefd7af5bbd36c32a05babcf73efc44b70b7540ae26f268f991fffcf51331f1",
@@ -81,5 +88,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "pSttq6bzV2E15kS5UhqFNIKBv1UB7GObKliziih7cJ1JZFBXD5J210onACvFWe0cGc7rR1aIWVg/VZ4jA3mBCg=="
+  "signature": "yE9f8h4T9Nvh6USGsp8ChbO2rR+UzJWBX88ifWzm623mxM3tfktfxmT7tX4MPOhcggwJKetsDklLpkkNXVAJAA=="
 }
