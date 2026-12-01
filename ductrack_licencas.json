@@ -1,8 +1,15 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-11-30T01:09:13.336394+00:00",
+  "generated_at": "2026-12-01T11:09:33.069065+00:00",
   "licenses": [
+    {
+      "installation_id": "09e28515e946210a8e9fd2e1a1d35482347527f7ff9671a80ed7428443f1017f",
+      "label": "Artemisia Nascimento",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-01T11:09:33.033981+00:00"
+    },
     {
       "installation_id": "26f265d5a1c53c151fef9a96336ef40082b2d93809e2caf5662551cac494c2b9",
       "label": "admar.monteiro (administrador)",
@@ -39,5 +46,5 @@
       "updated_at": "2026-11-27T11:05:40.004719+00:00"
     }
   ],
-  "signature": "TWLrvMIe7+pPHIxyUgjw7Q1son4NgXtZ3xOSdOiFCOb6PosCOmi0UX/tHLMZmuayDpvZ6S3cTjcSVanlQmKbBQ=="
+  "signature": "AHTcKgngYbtFKIyyMHvIPwElnjR4U8I91C8FoUXW9kNGecS5W1iW7tct1ozTTxenvfCTrxwC9Pe+r4UhAa5NDQ=="
 }
