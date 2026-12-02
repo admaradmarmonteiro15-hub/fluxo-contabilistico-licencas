@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-01T17:15:38.178786+00:00",
+  "generated_at": "2026-12-02T12:33:40.732333+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -37,6 +37,13 @@
       "status": "active",
       "expires_at": null,
       "updated_at": "2026-11-27T11:04:25.072442+00:00"
+    },
+    {
+      "installation_id": "4e80bfc3d30e2c1f1f5e2caf23c7fdce3ba294ad91bba9c4745f01438423856d",
+      "label": "Euritson Andrade",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-02T12:33:40.701258+00:00"
     },
     {
       "installation_id": "5438915b57df8f6f648d39c50f049a33b291daf44eeacc8cbd73f95cb469e637",
@@ -88,5 +95,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "yE9f8h4T9Nvh6USGsp8ChbO2rR+UzJWBX88ifWzm623mxM3tfktfxmT7tX4MPOhcggwJKetsDklLpkkNXVAJAA=="
+  "signature": "jf/j/tdJIPGn0JdMKXwsQgiZhn8LztxhQNPNyWDdjbKbbf338UBWki2PGBF6WkkpwVwtnlHyQpJxKQFi1wLeAg=="
 }
