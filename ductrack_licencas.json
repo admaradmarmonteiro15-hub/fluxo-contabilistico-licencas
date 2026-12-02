@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-02T12:33:40.732333+00:00",
+  "generated_at": "2026-12-02T17:18:44.791329+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -30,6 +30,13 @@
       "status": "active",
       "expires_at": null,
       "updated_at": "2026-11-13T10:24:43.828270+00:00"
+    },
+    {
+      "installation_id": "4e14576a11527b5eaddb07be473b44e1d8f8489778ae87b7ac25094b6042d956",
+      "label": "Ronise Veiga",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-02T17:18:44.764421+00:00"
     },
     {
       "installation_id": "4e238f3ed39d1dcb7126189641808f32b5a8d8e9685e10a349f1b88f6058bdca",
@@ -95,5 +102,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "jf/j/tdJIPGn0JdMKXwsQgiZhn8LztxhQNPNyWDdjbKbbf338UBWki2PGBF6WkkpwVwtnlHyQpJxKQFi1wLeAg=="
+  "signature": "TMtbW3sVudPur/X/96jTw/YSgU+AoMy77jiQJIwR/aJCqcPtrDaWtPDiYVEY0cUyPRV97FqQPR757ESaORo8AQ=="
 }
