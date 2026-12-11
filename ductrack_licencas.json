@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-02T17:18:44.791329+00:00",
+  "generated_at": "2026-12-11T20:11:22.158296+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -74,6 +74,13 @@
       "updated_at": "2026-12-01T13:36:16.506010+00:00"
     },
     {
+      "installation_id": "6928b887a7f438ed3d465154ec34669106245f24a5bec17186a9b73ddac90fe0",
+      "label": "Evanilda Silva",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-11T20:11:22.108657+00:00"
+    },
+    {
       "installation_id": "98239ed4d791e12977d29b4a4d2720aa0009a58fdd59237f38e4b3f33430fd6c",
       "label": "Nelida Silva",
       "status": "active",
@@ -102,5 +109,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "TMtbW3sVudPur/X/96jTw/YSgU+AoMy77jiQJIwR/aJCqcPtrDaWtPDiYVEY0cUyPRV97FqQPR757ESaORo8AQ=="
+  "signature": "pUrPR6v+YoaGP5Ewwlb8fJodwtpmCf/523rGEYX/7uoO9IwYqyOHsDy//l8QfQXYVEwkqTZZiiXMKSQIClcoAA=="
 }
