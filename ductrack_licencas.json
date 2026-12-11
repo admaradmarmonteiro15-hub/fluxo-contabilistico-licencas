@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-11T20:11:22.158296+00:00",
+  "generated_at": "2026-12-11T20:13:17.039038+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -67,6 +67,13 @@
       "updated_at": "2026-12-01T13:37:11.637816+00:00"
     },
     {
+      "installation_id": "6097f6f181bc85fd1d330156705f3587db212824d8b34691a99557e7dbb71fcb",
+      "label": "Jandira Barbosa",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-11T20:13:17.036185+00:00"
+    },
+    {
       "installation_id": "641991e1a85419a07a83833a17cf73e385c8b2eee54683362ca4833ded2abbdd",
       "label": "Viviane Gomes",
       "status": "active",
@@ -109,5 +116,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "pUrPR6v+YoaGP5Ewwlb8fJodwtpmCf/523rGEYX/7uoO9IwYqyOHsDy//l8QfQXYVEwkqTZZiiXMKSQIClcoAA=="
+  "signature": "qxsYJc6ILZNvO+3KZIMY4qsi1E50RuCC5Xx8oFGuuQLZUYNQIliMb/WZ76FENIHAfwTsdmLVuWlVRdDJRxuRDA=="
 }
