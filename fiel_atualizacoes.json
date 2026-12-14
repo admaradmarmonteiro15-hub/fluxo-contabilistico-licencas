@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "purpose": "fiel_updates",
+  "version": "5.4",
+  "installer": "Instalar-Fiel-5.4.exe",
+  "sha256": "1fbad7943cb15fe83adc13b71523ce28c7374a7c670e526477e0342ff4dfee11",
+  "size": 38150381,
+  "released_at": "2026-12-14T10:23:45.952Z",
+  "signature": "yaTkZJCrVIBZ35pMCPsVTpzreWzc/UKmItj+8ppdBnKr3xZW14lfKdtdbKLyEFmALWUQFQ+iZfB9Ail0fLt+BQ=="
+}
