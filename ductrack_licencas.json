@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-15T11:43:29.268889+00:00",
+  "generated_at": "2026-12-15T13:37:36.571737+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -23,6 +23,13 @@
       "status": "active",
       "expires_at": null,
       "updated_at": "2026-12-01T11:09:33.033981+00:00"
+    },
+    {
+      "installation_id": "133c7648a1ce265f29486f48d12cbc1c0b3340cb4184149568232e0cd9cae052",
+      "label": "Denise Tavares",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-15T13:37:36.543299+00:00"
     },
     {
       "installation_id": "26f265d5a1c53c151fef9a96336ef40082b2d93809e2caf5662551cac494c2b9",
@@ -123,5 +130,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "85Td5SqqNaButffTEX7pN0fvdBWbsIquym/GnqirUrWCtk3nkzsA5vvMwIL5MZ6j0iA8vemtVQ7I0d7VHNcqDw=="
+  "signature": "cgXG37Et7aI5zfNwQxzAjh9Qw2Lk9R6NEA4BqLNbxa+cIieibJLhzC9uICJN1p86/dK9zftABHB6FMZ7A7E4Dg=="
 }
