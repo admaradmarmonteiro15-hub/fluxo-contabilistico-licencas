@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "DUCTRACK",
-  "generated_at": "2026-12-11T20:13:17.039038+00:00",
+  "generated_at": "2026-12-15T11:43:29.268889+00:00",
   "licenses": [
     {
       "installation_id": "00684571397c6eb6589e6475f64984fac1e971b25679cd529c2005610834cc9d",
@@ -102,6 +102,13 @@
       "updated_at": "2026-11-12T15:13:50.934761+00:00"
     },
     {
+      "installation_id": "d0bb4541f72052823462b88269c99a2f495625c4572ab6c2839b14393f440e9e",
+      "label": "Suzilene Cruz",
+      "status": "active",
+      "expires_at": null,
+      "updated_at": "2026-12-15T11:43:29.242244+00:00"
+    },
+    {
       "installation_id": "e5241311462d9e343ca3d1fc2d37629e7a20fbc5d8b141ab0bef740a8f9d42a6",
       "label": "Rosalina Tavares",
       "status": "active",
@@ -116,5 +123,5 @@
       "updated_at": "2026-12-01T14:33:11.728121+00:00"
     }
   ],
-  "signature": "qxsYJc6ILZNvO+3KZIMY4qsi1E50RuCC5Xx8oFGuuQLZUYNQIliMb/WZ76FENIHAfwTsdmLVuWlVRdDJRxuRDA=="
+  "signature": "85Td5SqqNaButffTEX7pN0fvdBWbsIquym/GnqirUrWCtk3nkzsA5vvMwIL5MZ6j0iA8vemtVQ7I0d7VHNcqDw=="
 }
