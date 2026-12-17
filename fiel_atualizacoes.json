@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "purpose": "fiel_updates",
-  "version": "5.6",
-  "installer": "Instalar-Fiel-5.6.exe",
-  "sha256": "9e7d3abfcc1bfbcf262052294d8645b4951a20c9db8233d94527506ad2d716c6",
-  "size": 38153992,
-  "released_at": "2026-12-17T12:41:03.981Z",
-  "signature": "sN4sO0Iq1zK4qW90MLKncbC87bBPNipugbtVL3ckYamao3xbKUHLmxUzPtZqS/4S9bVQCcQLSJJfOP3Ajr2LAg=="
+  "version": "5.7",
+  "installer": "Instalar-Fiel-5.7.exe",
+  "sha256": "29871bc7d6894b1ab63a53ebceff005db1c6a6ec9e54f4a9854acb58fbb8be13",
+  "size": 38153542,
+  "released_at": "2026-12-17T12:54:25.891Z",
+  "signature": "YQvLgHFJUJ8YDTNbe5nAUv6Ud7kGWteU4mkSoYnf4w7xj+fmx7oQwhYFzGiYjlZv1nRtB/jomCi/s39UvcDPDw=="
 }
